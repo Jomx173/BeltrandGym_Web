@@ -1,0 +1,15 @@
+{
+    "id": "/",
+    "name": "Beltrand Gym",
+    "short_name": "Beltrand Gym",
+    "lang": "es-HN",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#101010",
+    "theme_color": "#101010",
+    "icons": [
+        { "src": "/src/assets/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+        { "src": "/src/assets/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    ]
+}
